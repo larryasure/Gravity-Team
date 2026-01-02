@@ -10,7 +10,7 @@ export default function Hero() {
         transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
         className="min-h-[70vh] px-9 bg-black text-white py-10"
       >
-        <div className="flex flex-col text-center space-y-3.5  max-w-3xl mx-auto">
+        <div className="flex flex-col text-center space-y-3.5  max-w-4xl mx-auto">
           <motion.h1
             initial={{ opacity: 0, rotate: -120}}
             animate={{ opacity: 1, rotate: 0 }}
