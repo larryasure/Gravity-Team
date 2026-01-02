@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+.lola {
+  background-image: url(/src/assets/background-blob-service-1.png.svg);
+
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+
+.lola2 {
+  background-image: url(/src/assets/middle-left-2.png-removebg-preview.png);
+ 
+
+
+};
+
+.lola3 {
+  background-image: url(/src/assets//lightyellow.png);
+  background-size: cover;
+}
+
+
